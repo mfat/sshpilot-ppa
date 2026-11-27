@@ -11,9 +11,9 @@ Priority: optional
 Section: net
 Filename: pool/main/s/sshpilot/sshpilot_6.5.3-1_arm64.deb
 Size: 7871018
-SHA256: 20eea4fec463a918153743c80a293f2f22590aef178a75611b5e90572c017834
-SHA1: c05fa4bbc156e5b6b7126806de4e0600e76d5f06
-MD5sum: 9210b5732e8c608d8a9c988724ec0a91
+SHA256: a0b04161d99b2a6024982d494d05f90125d37da8a752bbb5fb7792282a0b1aee
+SHA1: 990ec4c9b82d41b1f8fb8e6929f6f5bf6f6c2620
+MD5sum: 67fde473cb7b8088335a1221d4c82542
 Description: modern, lightweight SSH connection manager
  SSH Pilot is a user-friendly, modern and lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
