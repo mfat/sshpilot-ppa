@@ -1,19 +1,19 @@
 Package: sshpilot
-Version: 6.6.0-1
+Version: 6.6.1-1
 Architecture: amd64
 Maintainer: Mehdi <mah.fat@gmail.com>
-Installed-Size: 25540
+Installed-Size: 25576
 Depends: python3:any (>= 3.9~), libc6, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-vte-3.91, gir1.2-gtksource-5, gir1.2-secret-1, python3-cryptography, python3-keyring, python3-secretstorage, python3-psutil, python3-certifi, python3-yaml, libjs-xterm, openssh-client
 Recommends: sshpass, python3-pykeepass, gir1.2-webkit-6.0, libc6 (>= 2.29), libcairo2 (>= 1.2.4), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.5), libpango-1.0-0 (>= 1.44.3), libwinpr3-3 (>= 3.0.0), gir1.2-girepository-2.0, ssh-askpass
 Suggests: freerdp3-sdl | freerdp3-x11
 Homepage: https://github.com/mfat/sshpilot
 Priority: optional
 Section: net
-Filename: pool/main/s/sshpilot/sshpilot_6.6.0-1_amd64.deb
-Size: 9686692
-SHA256: c4ebe3a0ed24c9c6cf28f8f359eaf0de0d9213dc1269f5579c0b2a90e7d470cc
-SHA1: 121fe5d9e04d27c9e6d731853659e0d1786bf2b5
-MD5sum: 9f83075073020ac7e0c5f4803d3e1141
+Filename: pool/main/s/sshpilot/sshpilot_6.6.1-1_amd64.deb
+Size: 9693200
+SHA256: 611b98db019a08ca25f8684bce79c1fa4abf9b098f43094208a4aab4fc655d20
+SHA1: da390c098b3dd381d6ea171b71b86ae9a5a44510
+MD5sum: 568a68300b145232b5a3b71af19817c7
 Description: modern, lightweight SSH connection manager
  SSH Pilot is a user-friendly, modern and lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
