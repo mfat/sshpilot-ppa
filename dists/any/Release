@@ -2,27 +2,27 @@ Origin: GitHub
 Label: GitHub SSH Pilot
 Suite: stable
 Codename: any
-Date: Thu, 17 Dec 2026 23:34:13 UTC
+Date: Fri, 18 Dec 2026 19:38:42 UTC
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
- 446650d3967b56365344ba908ad401a9 1266 main/binary-amd64/Packages
- 0b55f8f1da3518537d255b806e3ba93b 729 main/binary-amd64/Packages.gz
+ ebdb2529ca843b7c1e8c78cceebd79c9 1286 main/binary-amd64/Packages
+ 87b84e1c0047a8fe570b7c4c6737944a 739 main/binary-amd64/Packages.gz
  751465677ee1d575e6d0f9f26dc1bbba 91 main/binary-amd64/Release
- 587575240c7f4d7b407bde5fe5504a7e 1266 main/binary-arm64/Packages
- bc12706152d696b1884c997cca38e78c 734 main/binary-arm64/Packages.gz
+ 8da837ad578b104e91fed9776b3b41de 1285 main/binary-arm64/Packages
+ 2cf9cf424aeaf139ad05111dc5a51e66 739 main/binary-arm64/Packages.gz
  a859a4e0fd510c01e1906c4ddc36bfd7 91 main/binary-arm64/Release
 SHA1:
- 349127dae761a1bcdce6a50dc7c84177afa78184 1266 main/binary-amd64/Packages
- 17fbc481a96da13651c166ffce3ef9a10123fc1c 729 main/binary-amd64/Packages.gz
+ e9d24315356239eed869d9261c0b8c8ce96d6d63 1286 main/binary-amd64/Packages
+ 17e0a81c3b03a0240bc272c655b8bcd9c10149f9 739 main/binary-amd64/Packages.gz
  6791f7da99ed6bc5ec4de32b58016926f1f1d1ca 91 main/binary-amd64/Release
- 9ddba061c393e75dfcb2e52845e4c76005610cf5 1266 main/binary-arm64/Packages
- 3dcff727e784f18fca955bed4c057905b83c14fb 734 main/binary-arm64/Packages.gz
+ e6836ca86d25009d37401fccb3faff08118e1de1 1285 main/binary-arm64/Packages
+ ae078a842012e8141ab763d1c911c3d8b25a1cf8 739 main/binary-arm64/Packages.gz
  c286a27ae5ed3fd33eb9f4dc24e7f55130311267 91 main/binary-arm64/Release
 SHA256:
- 79cff09a9a72b736e95b07cb84197a6201ab768c7124d989f6d64a8e5fd083f2 1266 main/binary-amd64/Packages
- 83913727018d720fc8051facc63e86ab19b24553e9a383a922b16f99ae7791f6 729 main/binary-amd64/Packages.gz
+ c7ce8ccb7138464c6f0da1ada6e56d8cc44924f29968637ac41beeb0ca54785e 1286 main/binary-amd64/Packages
+ f8619d33a7a1ce25d8cf11664d2e3ad944dcb8c9fabddc60a6d7b817b52b3e7c 739 main/binary-amd64/Packages.gz
  8eb1956a5bdf4eedf4289f7924a436d3eab8df5dca8aa52ffcfc708630773edc 91 main/binary-amd64/Release
- df89db410511f81c7612e029ac8d906f8ef0ae2a8294468997ae7dadb6cc695c 1266 main/binary-arm64/Packages
- b50beb61878ffb7a372bdce8cad45e24e63f6aaa2a636f1a9ba264fd330ae700 734 main/binary-arm64/Packages.gz
+ 13b6d2d1831bb0b2c91002d6aad345a17a0fb7bef57c4719e517fb13ad8a74da 1285 main/binary-arm64/Packages
+ 071da7929845b7f987f00e04b3acc8730748e16253f6799ddde0a04076ea782e 739 main/binary-arm64/Packages.gz
  2e0343f0708c9c8ce99ec204200ab8a543c8a18519184e40cfd6480856165791 91 main/binary-arm64/Release
