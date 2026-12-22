@@ -82,6 +82,14 @@ jobs:
             echo "Downloading from: $url"
             curl -fL "$url" -o "debs/$(basename "$url")"
           done
+          # gtkghostty, the terminal widget, from its own latest release that
+          # has packages (0.11.0 is the first).
+          curl -s https://api.github.com/repos/mfat/gtkghostty/releases/latest \
+            | jq -r '.assets[]? | select(.name | test("gtkghostty.*_(amd64|arm64)[.]deb$")) | .browser_download_url' \
+            | while read -r url; do
+                echo "Downloading from: $url"
+                curl -fL "$url" -o "debs/$(basename "$url")"
+              done
           ls -l debs
 
       - name: Sign Debian packages

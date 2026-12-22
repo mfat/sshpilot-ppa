@@ -27,6 +27,15 @@ sudo apt install sshpilot
 ```
 
 
+## Also here: gtkghostty
+
+[gtkghostty](https://github.com/mfat/gtkghostty), a terminal widget for GTK 4 applications. With the repository added as above:
+
+```bash
+sudo apt install gir1.2-gtkghostty-1   # for Python
+sudo apt install libgtkghostty-dev     # for C and Vala
+```
+
 ## License
 
 This repository only packages and distributes SSH Pilot. Please refer to the [original SSH Pilot repository](https://github.com/mfat/sshpilot) for license information.
