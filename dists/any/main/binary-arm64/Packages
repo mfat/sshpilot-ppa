@@ -1,3 +1,68 @@
+Package: gir1.2-gtkghostty-1
+Source: gtkghostty
+Version: 0.11.0
+Architecture: arm64
+Maintainer: mFat <mfat@users.noreply.github.com>
+Installed-Size: 23
+Depends: gir1.2-gtk-4.0 (>= 4.14), libgtkghostty-1-0 (>= 0.11.0)
+Multi-Arch: same
+Homepage: https://github.com/mfat/gtkghostty
+Priority: optional
+Section: introspection
+Filename: pool/main/g/gtkghostty/gir1.2-gtkghostty-1_0.11.0_arm64.deb
+Size: 5848
+SHA256: a335e746e17f69e69ff73ea46f3ea74688b1c9885e4def7ceb5b68ddcd681de3
+SHA1: fd5a0cd99645980e20e103559c116e26fc3897a5
+MD5sum: a8a31d97936c6a31ee85b2eecadea1b3
+Description: GTK 4 terminal widget with Ghostty's terminal core - introspection
+ A terminal for GTK 4 applications: text, colours, images, scrollback,
+ selection, search, links and input methods.
+ .
+ This package is for using it from Python and other languages.
+
+Package: libgtkghostty-1-0
+Source: gtkghostty
+Version: 0.11.0
+Architecture: arm64
+Maintainer: mFat <mfat@users.noreply.github.com>
+Installed-Size: 2453
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.14), libpango-1.0-0 (>= 1.44.3)
+Multi-Arch: same
+Homepage: https://github.com/mfat/gtkghostty
+Priority: optional
+Section: libs
+Filename: pool/main/g/gtkghostty/libgtkghostty-1-0_0.11.0_arm64.deb
+Size: 897746
+SHA256: 12a697ddb40b03ea69c8426f169336162c961afd4af22f56e0119efea5f3bf34
+SHA1: 0422d17bc40e252c417a3663969595b2d6ac7bb5
+MD5sum: e1c9ed805f9341372ffa9475453b3599
+Description: GTK 4 terminal widget with Ghostty's terminal core
+ A terminal for GTK 4 applications: text, colours, images, scrollback,
+ selection, search, links and input methods. It shows any stream of bytes, and
+ can run a local program.
+
+Package: libgtkghostty-dev
+Source: gtkghostty
+Version: 0.11.0
+Architecture: arm64
+Maintainer: mFat <mfat@users.noreply.github.com>
+Installed-Size: 185
+Depends: gir1.2-gtkghostty-1 (= 0.11.0), libgtk-4-dev (>= 4.14), libgtkghostty-1-0 (= 0.11.0), gir1.2-gtk-4.0-dev
+Multi-Arch: same
+Homepage: https://github.com/mfat/gtkghostty
+Priority: optional
+Section: libdevel
+Filename: pool/main/g/gtkghostty/libgtkghostty-dev_0.11.0_arm64.deb
+Size: 20300
+SHA256: 98ff17e58877f4f72e21e9900b657e2f2a21c75e30cdd7cdab8930595723b4fa
+SHA1: 001afdd8b8aa3815d0b11c5b18e607c87fa354e3
+MD5sum: f5f8cd73bd332bd03a7a19cfdd21dbf6
+Description: GTK 4 terminal widget with Ghostty's terminal core - development
+ A terminal for GTK 4 applications: text, colours, images, scrollback,
+ selection, search, links and input methods.
+ .
+ This package has the headers and the bindings for Vala.
+
 Package: sshpilot
 Version: 6.6.6-1
 Architecture: arm64
@@ -11,9 +76,9 @@ Priority: optional
 Section: net
 Filename: pool/main/s/sshpilot/sshpilot_6.6.6-1_arm64.deb
 Size: 8776998
-SHA256: 1ef2f7ce58aa4821f0d9a0d158e6329c653f2dd6f7270da0ef34f112a16f8cae
-SHA1: ef8bb188bc264b6be988a063f08a84dd31dbb387
-MD5sum: 26329baac78a23a2e79f92f554bdddfd
+SHA256: e1d435ae818e8ae92c07efb51893d0969162ddcc9c3713ae0db3682d93c5b14b
+SHA1: 6f30f325c1d0c069151a084b715d9c1c02e43ac4
+MD5sum: ee266ad86c49e0e7db61923889321ab5
 Description: modern, lightweight SSH connection manager
  SSH Pilot is a user-friendly, modern and lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
