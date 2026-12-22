@@ -11,9 +11,9 @@ Priority: optional
 Section: introspection
 Filename: pool/main/g/gtkghostty/gir1.2-gtkghostty-1_0.11.0_amd64.deb
 Size: 5852
-SHA256: 40400dc9984239d61718fea8edfae39ecd83e7d0b3a3fdf8f558c3240ee8aa2b
-SHA1: de0688aa9fe141ff760f1fc707fbaeeb40897730
-MD5sum: 01f33cdfb8fbe7e0a69be379a0c20d45
+SHA256: d0c59b6fd8300857fe8b4778c0f3360a17e2e32148175cf20a564cccb6f78efa
+SHA1: cd62ba7900dcaf59231f5edf57d1abb18548376e
+MD5sum: dbce848891403817685b5b81ebbd2080
 Description: GTK 4 terminal widget with Ghostty's terminal core - introspection
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods.
@@ -33,9 +33,9 @@ Priority: optional
 Section: libs
 Filename: pool/main/g/gtkghostty/libgtkghostty-1-0_0.11.0_amd64.deb
 Size: 953798
-SHA256: 151f27c170e3f2b463909391e8001d955dac215d662b11577bca6ee2361547e7
-SHA1: 5a963be92cd2567337be831f5c0b9ed4ce573cd3
-MD5sum: 534e0155efd8df6a9ffaefdfe1567ddf
+SHA256: 849f1306d187e64b19710bb60feb30a0a74ad72a1eb2f0d681f8b04b5569cabd
+SHA1: 4482af308211ebaea37cda1197ca3c0adb8316df
+MD5sum: 6830957d32f0023ed4fdbd430ed01e72
 Description: GTK 4 terminal widget with Ghostty's terminal core
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods. It shows any stream of bytes, and
@@ -54,9 +54,9 @@ Priority: optional
 Section: libdevel
 Filename: pool/main/g/gtkghostty/libgtkghostty-dev_0.11.0_amd64.deb
 Size: 20306
-SHA256: 36aaf955cf4a16f42faf4a8e556bfaceae55e0ae599f5bee723a789700b3abfb
-SHA1: b82772e53a147e01a4decde1aed62b69573169cc
-MD5sum: 74014ca0260ebf452104f73161f89bb9
+SHA256: e0c98ba5ba5fae4184d3a8613e1f9236b4ebd2493ca884330ea08237b4c654e9
+SHA1: 578ea4e7de3e31a4b48223440caea0aab501fcfd
+MD5sum: 0ee6ff29046392a22d4b0582ef1eef37
 Description: GTK 4 terminal widget with Ghostty's terminal core - development
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods.
@@ -64,21 +64,21 @@ Description: GTK 4 terminal widget with Ghostty's terminal core - development
  This package has the headers and the bindings for Vala.
 
 Package: sshpilot
-Version: 6.6.6-1
+Version: 6.6.7-1
 Architecture: amd64
 Maintainer: Mehdi <mah.fat@gmail.com>
-Installed-Size: 29715
+Installed-Size: 29779
 Depends: python3:any (>= 3.9~), libc6, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-vte-3.91, gir1.2-gtksource-5, gir1.2-secret-1, python3-cryptography, python3-keyring, python3-secretstorage, python3-psutil, python3-certifi, python3-yaml, libjs-xterm, openssh-client
-Recommends: sshpass, python3-pykeepass, python3-fonttools, gir1.2-webkit-6.0, libc6 (>= 2.29), libcairo2 (>= 1.2.4), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.5), libpango-1.0-0 (>= 1.44.3), libwinpr3-3 (>= 3.0.0), gir1.2-girepository-2.0, ssh-askpass
+Recommends: sshpass, python3-pykeepass, python3-fonttools, gir1.2-webkit-6.0, libc6 (>= 2.29), libcairo2 (>= 1.2.4), libfreerdp-client3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.0.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.8), libpango-1.0-0 (>= 1.44.3), libwinpr3-3 (>= 3.0.0), gir1.2-girepository-2.0, ssh-askpass
 Suggests: freerdp3-sdl | freerdp3-x11
 Homepage: https://github.com/mfat/sshpilot
 Priority: optional
 Section: net
-Filename: pool/main/s/sshpilot/sshpilot_6.6.6-1_amd64.deb
-Size: 10367324
-SHA256: 5de1bbb74804fe32c36b25903f74ae20ac4bfee4092f4982ac6538b7520de222
-SHA1: 3d10138374ff0235607b7cce2f3aa3c38ee805de
-MD5sum: e7a8436217d9e6f6407299c73ef2b524
+Filename: pool/main/s/sshpilot/sshpilot_6.6.7-1_amd64.deb
+Size: 10385490
+SHA256: 4d988413a98fefd822099098e5fd065b79126c1a44bda274824786da58a0cc99
+SHA1: d1acca5f1ce04fe6394793a32601909495472ba7
+MD5sum: 5cc30dbe041efa5be2bfac81a57bd6f2
 Description: modern, lightweight SSH connection manager
  SSH Pilot is a user-friendly, modern and lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
