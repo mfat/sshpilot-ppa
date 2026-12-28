@@ -1,19 +1,19 @@
 Package: gir1.2-gtkghostty-1
 Source: gtkghostty
-Version: 0.12.0
+Version: 0.13.0
 Architecture: amd64
 Maintainer: mFat <mfat@users.noreply.github.com>
-Installed-Size: 24
-Depends: gir1.2-gtk-4.0 (>= 4.14), libgtkghostty-1-0 (>= 0.12.0)
+Installed-Size: 25
+Depends: gir1.2-gtk-4.0 (>= 4.14), libgtkghostty-1-0 (>= 0.13.0)
 Multi-Arch: same
 Homepage: https://github.com/mfat/gtkghostty
 Priority: optional
 Section: introspection
-Filename: pool/main/g/gtkghostty/gir1.2-gtkghostty-1_0.12.0_amd64.deb
-Size: 6182
-SHA256: cbee370a16891f611f61adcee24ecc045237bb731dedff40447cbd3b8e0b4c38
-SHA1: 32cf8308d42596ef1c2ea5ff7a15a885d2c66306
-MD5sum: 2e651db3e5fd306bfe51474c1feda886
+Filename: pool/main/g/gtkghostty/gir1.2-gtkghostty-1_0.13.0_amd64.deb
+Size: 6306
+SHA256: 100f3c646db58f1d8aab2453bfb37c0bdb547dd01bdf58c8f440affccad33cda
+SHA1: bea69835a9317945acde119360cb6f565d0b48c0
+MD5sum: ae6f5e73c6e88cd403fc08bf12a6e9b5
 Description: GTK 4 terminal widget with Ghostty's terminal core - introspection
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods.
@@ -22,20 +22,20 @@ Description: GTK 4 terminal widget with Ghostty's terminal core - introspection
 
 Package: libgtkghostty-1-0
 Source: gtkghostty
-Version: 0.12.0
+Version: 0.13.0
 Architecture: amd64
 Maintainer: mFat <mfat@users.noreply.github.com>
-Installed-Size: 2722
+Installed-Size: 2870
 Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.14), libpango-1.0-0 (>= 1.44.3)
 Multi-Arch: same
 Homepage: https://github.com/mfat/gtkghostty
 Priority: optional
 Section: libs
-Filename: pool/main/g/gtkghostty/libgtkghostty-1-0_0.12.0_amd64.deb
-Size: 955464
-SHA256: 2f077fb448ba6704095c9869a60caf4348f729ab0ec74ff86dff8344ded16b96
-SHA1: 6e7f7c4ff482bc903207b38ec6700a1cb345736f
-MD5sum: 942af83b48d7b5f8a009b58d153d3acc
+Filename: pool/main/g/gtkghostty/libgtkghostty-1-0_0.13.0_amd64.deb
+Size: 995698
+SHA256: b86501b2d19c1a0b4ce59003f69582ecd7eec45a54c20fddb3889cd8b46c6361
+SHA1: ce2c5d314ac23d694d9e83b27ceb9c921454857b
+MD5sum: 3704aca76a8ab2b5fe5f3811b4e1e9f7
 Description: GTK 4 terminal widget with Ghostty's terminal core
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods. It shows any stream of bytes, and
@@ -43,20 +43,20 @@ Description: GTK 4 terminal widget with Ghostty's terminal core
 
 Package: libgtkghostty-dev
 Source: gtkghostty
-Version: 0.12.0
+Version: 0.13.0
 Architecture: amd64
 Maintainer: mFat <mfat@users.noreply.github.com>
-Installed-Size: 198
-Depends: gir1.2-gtkghostty-1 (= 0.12.0), libgtk-4-dev (>= 4.14), libgtkghostty-1-0 (= 0.12.0), gir1.2-gtk-4.0-dev
+Installed-Size: 208
+Depends: gir1.2-gtkghostty-1 (= 0.13.0), libgtk-4-dev (>= 4.14), libgtkghostty-1-0 (= 0.13.0), gir1.2-gtk-4.0-dev
 Multi-Arch: same
 Homepage: https://github.com/mfat/gtkghostty
 Priority: optional
 Section: libdevel
-Filename: pool/main/g/gtkghostty/libgtkghostty-dev_0.12.0_amd64.deb
-Size: 21524
-SHA256: c6848e25b433c2517b6bcdb68e18f8de84af4cdf5506cca5117866b4a314119b
-SHA1: 29d21094dfbfdbc0a9dc4fc0753527b83df18b51
-MD5sum: daef35218f4136f3c3a49014cf2b6802
+Filename: pool/main/g/gtkghostty/libgtkghostty-dev_0.13.0_amd64.deb
+Size: 22306
+SHA256: d7ab3a43e485dab5b5dcfd721de44f3177b1552ead0b2e6f6c64c3ba1661670a
+SHA1: 362e829eb0c46bdac5105afc800463dbd877de7c
+MD5sum: 406ff40c61e75989dbd41aa4a1f5318c
 Description: GTK 4 terminal widget with Ghostty's terminal core - development
  A terminal for GTK 4 applications: text, colours, images, scrollback,
  selection, search, links and input methods.
@@ -76,9 +76,9 @@ Priority: optional
 Section: net
 Filename: pool/main/s/sshpilot/sshpilot_6.6.10-1_amd64.deb
 Size: 10408464
-SHA256: d845bc72b11eef6f2ed843d89a958219b77236bf7f100302bd746b3fbff83e06
-SHA1: b6a5c527fa3f6384ec50ce4fbd395a42b67ae7b2
-MD5sum: 9c9307f4fa9ff11301f52c5f2f774ff9
+SHA256: 3acd1dfb8f9266126eb5293e548d237eff1669aef40f449ee3f40028cb813b53
+SHA1: 32573dc849da05491be9d7ecfce421ec9949beff
+MD5sum: bee4c34f45dda3afcc4006a54911b63b
 Description: modern, lightweight SSH connection manager
  SSH Pilot is a user-friendly, modern and lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
